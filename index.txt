@@ -1,0 +1,14 @@
+npm create next-app@latest my-app --yes
+NextJS has File based Routing, Based on folders routes are created
+app -> content folder->page.tsx  => localhost:9000/content
+
+by default in app->layout.tsx ->
+<body className="min-h-full flex flex-col">
+        <h1>My favoraite movie is Jai Sulthan </h1>
+        {children}
+        </body>
+
+above or below children whateverv u add, it will be default setings, it wont change anywhere
+
+for dynamic routes => [] is used, eg:- [movie] =>hello/8979 =>it will give the default text
+functions and components name should not be start with small letter
