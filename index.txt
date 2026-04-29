@@ -1,3 +1,5 @@
+Nextjs :- Build on the top of React , 
+
 npm create next-app@latest my-app --yes
 NextJS has File based Routing, Based on folders routes are created
 app -> content folder->page.tsx  => localhost:9000/content
@@ -8,7 +10,127 @@ by default in app->layout.tsx ->
         {children}
         </body>
 
-above or below children whateverv u add, it will be default setings, it wont change anywhere
+above or below children whatever u add, it will be default setings, it wont change anywhere
 
 for dynamic routes => [] is used, eg:- [movie] =>hello/8979 =>it will give the default text
 functions and components name should not be start with small letter
+
+Nextjs uses:-
+=======================
+1)Routing :- file system routing :- all routs must live inside app folder
+                                 :- route files must be page.js /page.tsx /page.jsx 
+                                 :- route name becomes the route
+                                 :- each folder is the segment of url path
+                                 :- nested routes
+                                 :- dynamic routes
+                                 :- route handlers
+
+
+2)API routes :- 
+                
+3)server components, client components
+4)Server-Side Rendering (SSR)
+5)Static Site Generation (SSG)
+6)Incremental Static Regeneration (ISR)
+7)Image Optimization
+8)Code Splitting
+9)Prefetching
+10)Caching
+11)File upload
+12)Error Handling
+13)Middleware
+14)Route Handlers
+15)Metadata API
+12)Data Fetching
+13)Styling
+14)Templating
+15)Layouts
+16)Error pages
+17)Loading states
+18)Optimization
+19)Type Safety
+20)Build Time Rendering
+21)Runtime Rendering
+22)Deployment
+23)Performance
+24)Security
+25)Accessibility
+26)SEO
+27)Internationalization
+28)Middleware
+29)Route Handlers
+30)Metadata API
+31)Environment Variables
+32)Static Assets
+33)Dynamic Rendering
+34)Partial Prerendering
+35)Streaming
+36)Server Actions
+37)App Router
+38)Page Router
+39)Layouts
+40)Pages
+41)Components
+42)Hooks
+43)API Routes
+44)Error Handling
+45)Middleware
+46)Route Handlers
+47)Metadata API
+48)Environment Variables
+49)Static Assets
+50)Dynamic Rendering
+51)Partial Prerendering
+52)Streaming
+53)Server Actions
+54)App Router
+55)Page Router
+56)Layouts
+57)Pages
+58)Components
+59)Hooks
+60)API Routes
+61)Error Handling
+62)Middleware
+63)Route Handlers
+64)Metadata API
+65)Environment Variables
+66)Static Assets
+67)Dynamic Rendering
+68)Partial Prerendering
+69)Streaming
+70)Server Actions
+
+React server components:- It will run on server, it wont send to browser, it is an architecture to create react components by dividing them into 2 distinct types
+
+1)Client components :- 
+        Can use browser features directly, 
+        can use useState, useEffect, react hooks or handle user interactions, 
+        cannot to server side tasks like reading files, fetching files directly from a database, access backend logic
+
+2)Server components :- 
+        default(reading files, fetching files directly from a database, access backend logic), 
+        Cannot use useState, useEffect, react hooks or handle user interactions
+        
+    use 'use client' for client components
+
+    server components are used for data fetching and accessing backend logic
+    client components are used for user interaction and browser features
+
+
+Shadcn ui:-
+=====================
+npx shadcn@latest init --preset b0 --template next
+npx shadcn@latest add card
+npm install next-themes  (components/ui/theme-provider.tsx)
+shadcn in chrome->docs->copy create project and add components commands->paste in terminal
+ <ThemeProvider
+            attribute="class"
+            defaultTheme="system"
+            enableSystem
+            disableTransitionOnChange
+          ></ThemeProvider>   add  main section between this theme provider in layout.tsx
+
+buttonVariants({variant:"link"}):- varients = link ,ghost
+
+suppressHydrationWarning :- add this in <html > in layout.tsx
